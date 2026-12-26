@@ -783,6 +783,7 @@ if(isFinite(br)&&br>=20&&br<=60)document.documentElement.style.setProperty('--ba
 <button class="btn" id="checkinBtn" type="button">✅ 報到流程</button>
 <button class="btn" id="programToggle" type="button" aria-expanded="false">🎬 流程控制</button>
 <button class="btn" id="albumBtn" type="button">📸 活動相簿輪播</button>
+<a class="btn" id="albumDriveBtn" href="https://drive.google.com/drive/folders/1gTl-sxdRS0YVtYfAVO6XoISj_gFB3I_F" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">🗂️ 開啟相簿硬碟（新增／刪除檔案）</a>
 <button class="btn" id="albumSkipBtn" type="button">⏭️ 相簿緊急跳過（封鎖目前項）</button>
 <button class="btn" id="retireBtn" type="button">🎬 蔡士松理事長卸任回顧影片（感人篇）</button>
 <div class="guestModeCtl" role="group" aria-label="貴賓背板模式"><span class="gmLabel">貴賓背板</span><button class="guestModeBtn on" id="guestWelcomeBtn" type="button" aria-pressed="true">歡迎蒞臨</button><button class="guestModeBtn" id="guestSpeechBtn" type="button" aria-pressed="false">貴賓致詞</button></div>
@@ -1008,7 +1009,7 @@ let retireRun = 0;
 let tempGuest = {unit:"",title:"",name:""};
 let albumSkipSeq = 0, albumSkipSeen = null; // 每次點選回顧影片遞增時間戳，確保大螢幕重新播放
 const isDisplay = /(?:^|[#&])display(?:$|&)/.test(location.hash);
-const APP_VERSION = "2026-12-26-temp-panel-size-21";
+const APP_VERSION = "2026-12-26-album-drive-22";
 let displayConnected = false, lastHelloAt = 0, applyingRemote = false, syncSeq = Date.now(), lastAppliedSeq = -1, lastAppliedStateKey = "";
 let displayWindow = null;
 const SYNC_KEY = "guest-backdrop-1227-dual-list-36-82-v4";
